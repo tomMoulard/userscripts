@@ -10,14 +10,6 @@
 }
 }
 
-@-moz-document regexp("https://github.com/.*/.*/pulls?.*") {
-/* pull request list */
-[data-component="PageLayout.Content"] > [data-width],
-[data-component="PageLayout.Header"] [data-width] {
-	max-width: none !important;
-}
-}
-
 @-moz-document regexp("https://github\\.com/[^/]+/[^/?#]+/?([?#].*)?") {
 /* repository home */
 [data-selector="repos-split-pane-content"] > [data-component="SplitPageLayout"] {
@@ -41,5 +33,13 @@
 /* file list row hover */
 tr.react-directory-row:hover > td {
 	background-color: var(--bgColor-neutral-muted, rgba(128, 128, 128, 0.2)) !important;
+}
+}
+
+@-moz-document regexp("https://github\\.com/[^/]+/[^/]+/actions([/?#].*)?"), regexp("https://github\\.com/[^/]+/[^/]+/deployments([/?#].*)?"), regexp("https://github\\.com/[^/]+/[^/]+/pulls([/?#].*)?") {
+/* pull request list, deployments, actions */
+[data-component="PageLayout.Content"] > [data-width],
+[data-component="PageLayout.Header"] [data-width] {
+	max-width: none !important;
 }
 }

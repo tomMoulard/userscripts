@@ -9,3 +9,30 @@
 	max-width: none !important;
 }
 }
+
+@-moz-document regexp("https://github.com/.*/.*/pulls?.*") {
+/* pull request list */
+[data-component="PageLayout.Content"] > [data-width],
+[data-component="PageLayout.Header"] [data-width] {
+	max-width: none !important;
+}
+}
+
+@-moz-document regexp("https://github\\.com/[^/]+/[^/?#]+/?([?#].*)?") {
+/* repository home */
+[data-selector="repos-split-pane-content"] > [data-component="SplitPageLayout"] {
+	max-width: none !important;
+}
+[data-selector="repos-split-pane-content"] .markdown-body.container-lg {
+	max-width: none !important;
+}
+
+[data-selector="repos-split-pane-content"] > [data-component="SplitPageLayout"] {
+	max-width: none !important;
+}
+[data-component="SplitPageLayout.Content"],
+[data-component="SplitPageLayout.Content"] > [data-width] {
+	max-width: none !important;
+	flex-grow: 1 !important;
+}
+}

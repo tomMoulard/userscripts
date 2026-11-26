@@ -1,0 +1,11 @@
+@-moz-document regexp("https://github.com/.*/.*/pull/.*") {
+/* pull request conversation */
+[data-component="SplitPageLayout.Content"],
+[data-component="SplitPageLayout.Content"] > [data-width] {
+	max-width: none !important;
+	flex-grow: 1 !important;
+}
+[data-component="SplitPageLayout"] [data-component="PageHeader"] {
+	max-width: none !important;
+}
+}

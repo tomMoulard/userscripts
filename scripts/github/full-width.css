@@ -43,3 +43,28 @@ tr.react-directory-row:hover > td {
 	max-width: none !important;
 }
 }
+
+@-moz-document regexp("https://github\\.com/[^/]+/[^/]+/releases([/?#].*)?") {
+/* releases list */
+[data-component="PageLayout.Content"] > [data-width],
+[data-component="PageLayout.Header"] [data-width] {
+	max-width: none !important;
+}
+
+/* single release */
+main .container-xl {
+	max-width: none !important;
+}
+}
+
+@-moz-document regexp("https://github\\.com/[^/]+/[^/]+/compare([/?#].*)?") {
+/* compare */
+main .container-xl {
+	max-width: none !important;
+}
+
+/* commit list row hover */
+li.js-commits-list-item:hover {
+	background-color: var(--bgColor-neutral-muted, rgba(128, 128, 128, 0.2)) !important;
+}
+}

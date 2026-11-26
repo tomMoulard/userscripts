@@ -36,3 +36,10 @@
 	flex-grow: 1 !important;
 }
 }
+
+@-moz-document regexp("https://github\\.com/[^/]+/[^/?#]+/?([?#].*)?") {
+/* file list row hover */
+tr.react-directory-row:hover > td {
+	background-color: var(--bgColor-neutral-muted, rgba(128, 128, 128, 0.2)) !important;
+}
+}

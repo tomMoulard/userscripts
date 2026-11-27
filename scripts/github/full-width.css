@@ -68,3 +68,11 @@ li.js-commits-list-item:hover {
 	background-color: var(--bgColor-neutral-muted, rgba(128, 128, 128, 0.2)) !important;
 }
 }
+
+@-moz-document regexp("https://github\\.com/[^/]+/[^/]+/pull/\\d+([/?#].*)?") {
+/* merge dialog */
+[data-component="Dialog"]:has([data-telemetry-action^="pull_requests.merge"]) {
+	width: calc(100vw - 64px) !important;
+	max-width: none !important;
+}
+}
